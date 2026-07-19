@@ -51,7 +51,7 @@
 ||lanky-bar.com^
 ||uk.yahoo.com^
 ||yahoo.com^
-*.xyz^
+||*.xyz^
 # =====================================================
 # YOUTUBE / GOOGLE ADS BLOCKING (SAFE VERSION)
 # =====================================================
