@@ -2,6 +2,39 @@
 # Date: 05/07/2026
 
 # =====================================================
+# SCAM / HIGH-RISK / FRAUD-RELATED SITES
+# (use carefully — may affect legitimate services)
+# =====================================================
+
+||remitly.com^
+||xoom.com^
+||gltechnologies.net^
+||coinbase.com^
+||whitebit.com^
+||exchange.pointpay.io^
+||flixbaba.net^
+||lanky-bar.com^
+||uk.yahoo.com^
+||yahoo.com^
+
+# =====================================================
+# YOUTUBE / GOOGLE ADS BLOCKING (SAFE VERSION)
+# =====================================================
+
+||doubleclick.net^
+||googleadservices.com^
+||googlesyndication.com^
+||pagead2.googlesyndication.com^
+||adservice.google.com^
+||ads.youtube.com^
+||static.doubleclick.net^
+
+# =====================================================
+# Top Level Domain (TLD) Blocking
+# =====================================================
+||xyz^
+
+# =====================================================
 # DATING WEBSITES
 # =====================================================
 
@@ -35,40 +68,6 @@
 ||snack.app^
 ||getsnack.app^
 ||mingle2.com^
-
-# =====================================================
-# SCAM / HIGH-RISK / FRAUD-RELATED SITES
-# (use carefully — may affect legitimate services)
-# =====================================================
-
-||remitly.com^
-||xoom.com^
-||gltechnologies.net^
-||coinbase.com^
-||whitebit.com^
-||exchange.pointpay.io^
-||flixbaba.net^
-||lanky-bar.com^
-||uk.yahoo.com^
-||yahoo.com^
-
-# =====================================================
-# YOUTUBE / GOOGLE ADS BLOCKING (SAFE VERSION)
-# =====================================================
-
-||doubleclick.net^
-||googleadservices.com^
-||googlesyndication.com^
-||pagead2.googlesyndication.com^
-||adservice.google.com^
-||ads.youtube.com^
-||static.doubleclick.net^
-
-# =====================================================
-# Top Level Domain (TLD) Blocking
-# =====================================================
-||xyz^
-
 
 # =====================================================
 # ADULT CONTENT / PORNOGRAPHIC WEBSITES 
