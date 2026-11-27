@@ -1,3 +1,7 @@
+# Title: YouTube Ad Block
+# Date: 27/11/26
+# Time: 18:51PM
+
 ||youtube.com/ad*^
 ||youtube.com/api/ads*
 ||youtube.com/ads*
