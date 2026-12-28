@@ -29,11 +29,11 @@
 #   ADULT - BDSM & FETISH                                    282    0.5%
 #   GAMBLING & BETTING                                        63    0.1%
 #   CRYPTO & EXCHANGES                                        33    0.1%
-#   PIRACY & STREAMING                                        26    0.0%
+#   PIRACY & STREAMING                                        25    0.0%
 #   INVESTING & TRADING                                       12    0.0%
 #   ADS & TRACKERS                                             5    0.0%
 #   REVIEW - MAINSTREAM SERVICES (still blocked)               5    0.0%
-#   SCAM / FRAUD / HIGH-RISK                                   4    0.0%
+#   SCAM / FRAUD / HIGH-RISK                                   3    0.0%
 #   TOP LEVEL DOMAIN (TLD) BLOCKING                            1    0.0%
 #   --------------------------------------------------------------------
 #   TOTAL                                                 55,066  100.0%
