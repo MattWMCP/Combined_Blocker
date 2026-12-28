@@ -13,33 +13,34 @@
 # SUMMARY
 # =====================================================================
 #
-# Total active rules: 55,008
-# Sections: 16 (ordered by rule count, largest first)
+# Total active rules: 55,066
+# Sections: 17 (ordered by rule count, largest first)
 #
 #   SECTION                                                RULES   SHARE
 #   --------------------------------------------------------------------
-#   ADULT - GENERAL                                       49,940   90.8%
-#   DATING & HOOKUP WEBSITES                               1,378    2.5%
-#   ADULT - HENTAI & ANIME                                   908    1.7%
+#   ADULT - GENERAL                                       49,941   90.7%
+#   DATING & HOOKUP WEBSITES                               1,382    2.5%
+#   ADULT - HENTAI & ANIME                                   908    1.6%
 #   ADULT - CAM & LIVE CHAT                                  715    1.3%
 #   ADULT - GAY & BI                                         654    1.2%
 #   ADULT - TUBE & STREAMING                                 411    0.7%
 #   ADULT - DATING & HOOKUP                                  339    0.6%
 #   EXTREME / GORE / SHOCK                                   285    0.5%
 #   ADULT - BDSM & FETISH                                    282    0.5%
-#   GAMBLING & BETTING                                        51    0.1%
-#   CRYPTO & TRADING                                          17    0.0%
-#   PIRACY & STREAMING                                        13    0.0%
+#   GAMBLING & BETTING                                        63    0.1%
+#   CRYPTO & EXCHANGES                                        33    0.1%
+#   PIRACY & STREAMING                                        26    0.0%
+#   INVESTING & TRADING                                       12    0.0%
 #   ADS & TRACKERS                                             5    0.0%
 #   REVIEW - MAINSTREAM SERVICES (still blocked)               5    0.0%
 #   SCAM / FRAUD / HIGH-RISK                                   4    0.0%
 #   TOP LEVEL DOMAIN (TLD) BLOCKING                            1    0.0%
 #   --------------------------------------------------------------------
-#   TOTAL                                                 55,008  100.0%
+#   TOTAL                                                 55,066  100.0%
 #
 # Tidied 28/12/2026: duplicates, redundant subdomain rules, www. prefixes,
 # junk and malformed lines removed. No sites were unblocked.
-# Added 28/12/2026: gambling, crypto and piracy sections, plus dating and adult gaps.
+# Added 28/12/2026: gambling, crypto, investing, piracy sections, plus dating and adult gaps.
 # =====================================================================
 
 # =====================================================================
@@ -99,22 +100,28 @@
 ||betfair.com^
 ||betfred.com^
 ||betmgm.com^
+||betuk.com^
 ||betvictor.com^
 ||betway.com^
 ||boylesports.com^
 ||bwin.com^
 ||casino.com^
 ||casumo.com^
+||casushi.com^
 ||coral.co.uk^
 ||draftkings.com^
 ||fanduel.com^
+||fanteam.com^
 ||foxybingo.com^
+||grosvenorcasino.com^
 ||grosvenorcasinos.com^
+||hippodrome.co.uk^
 ||jackpotjoy.com^
 ||kwiff.com^
 ||ladbrokes.com^
 ||leovegas.com^
 ||livescorebet.com^
+||lottoland.co.uk^
 ||matchbook.com^
 ||meccabingo.com^
 ||midnite.com^
@@ -123,46 +130,87 @@
 ||mrq.com^
 ||national-lottery.co.uk^
 ||netbet.co.uk^
+||newtonabbot.co.uk^
 ||paddypower.com^
 ||partycasino.com^
 ||pokerstars.com^
 ||pokerstars.uk^
+||pokerstarscasino.com^
 ||quinnbet.com^
 ||royalpanda.com^
 ||skybet.com^
 ||skycasino.com^
+||skyvegas.com^
 ||smarkets.com^
+||sportingindex.com^
 ||spreadex.com^
 ||talksportbet.com^
 ||tombola.co.uk^
 ||tote.co.uk^
 ||unibet.com^
+||videoslots.com^
 ||virginbet.com^
 ||virgingames.com^
 ||williamhill.com^
+||williamhillcasino.com^
 
 # =====================================================================
-# CRYPTO & TRADING
-# Crypto exchanges, brokers and trading platforms.
+# CRYPTO & EXCHANGES
+# Crypto exchanges and brokers.
 # =====================================================================
 
 ||binance.com^
 ||binance.us^
+||bitfinex.com^
 ||bitget.com^
+||bitmart.com^
+||bitpanda.com^
+||bitstamp.net^
 ||bybit.com^
+||cex.io^
+||coinex.com^
+||coinjar.com^
 ||coinspot.com.au^
 ||crypto.com^
 ||deriv.com^
 ||etoro.com^
+||gate.io^
 ||gemini.com^
+||htx.com^
 ||ig.com^
 ||kraken.com^
 ||kucoin.com^
+||lbank.com^
+||localbitcoins.com^
+||luno.com^
 ||mexc.com^
 ||okx.com^
+||paxful.com^
 ||plus500.com^
+||poloniex.com^
 ||robinhood.com^
+||swyftx.com^
+||uphold.com^
 ||xtb.com^
+
+# =====================================================================
+# INVESTING & TRADING
+# Stockbrokers, investing apps and CFD/forex trading platforms.
+# Includes mainstream long-term investing apps, not just speculative trading.
+# =====================================================================
+
+||admiralmarkets.com^
+||avatrade.com^
+||cityindex.co.uk^
+||cmcmarkets.com^
+||degiro.co.uk^
+||freetrade.io^
+||fxcm.com^
+||interactiveinvestor.com^
+||oanda.com^
+||saxobank.com^
+||spreadco.com^
+||trading212.com^
 
 # =====================================================================
 # DATING & HOOKUP WEBSITES
@@ -370,6 +418,7 @@
 ||chinesekisses.com^
 ||chinesepeoplemeet.com^
 ||chinesepersonals.ca^
+||chispa.com^
 ||christianamericansingles.com^
 ||christiancafe.com^
 ||christianconnection.com^
@@ -380,6 +429,7 @@
 ||christianmingle.com^
 ||citassenioronline.es^
 ||clickandflirt.com^
+||clover.co^
 ||clubeamizade.com^
 ||clubedamizade.com^
 ||clubs-de-rencontres.fr^
@@ -1409,6 +1459,7 @@
 ||tallfriends.com^
 ||tancdn.com^
 ||tangodatingonline.com^
+||tantan.com^
 ||tantanapp.com^
 ||tattoolovers.com^
 ||tchatche.com^
@@ -1425,6 +1476,7 @@
 ||thedataagency.com^
 ||thedatingjudge.com^
 ||thedatingnetwork.com^
+||theleague.com^
 ||thematchmakerofmaine.com^
 ||thematureconnection.com^
 ||thepeggingclub.com^
@@ -16859,6 +16911,7 @@
 ||fantasyshemalep.com^
 ||fantasyvintage.com^
 ||fanun4u.blogspot.com^
+||fanvue.com^
 ||fanxxx.org^
 ||fap-guru.cc^
 ||fap-guru.day^
@@ -54851,18 +54904,31 @@
 # Torrent, streaming and illegal sports stream sites.
 # =====================================================================
 
+||123movies.com^
 ||1337x.to^
+||9anime.to^
+||aniwatch.to^
+||bolly4u.com^
 ||buffstreams.tv^
+||cineby.app^
 ||dodi-repacks.site^
+||einthusan.tv^
 ||fitgirl-repacks.site^
 ||fmovies.to^
+||hdhub4u.com^
+||lookmovie.to^
+||movie-web.app^
 ||nyaa.si^
+||primewire.mov^
 ||putlocker.com^
 ||soap2day.to^
 ||streameast.to^
+||theflixer.tv^
 ||thepiratebay.org^
 ||torrentgalaxy.to^
 ||totalsportek.com^
+||vegamovies.com^
+||yesmovies.mn^
 ||yts.mx^
 
 # =====================================================================
