@@ -47,6 +47,8 @@
 ||tinder.com^
 ||hinge.com^
 ||hinge.co^
+||imhitop.com^
+||imnoviplay.com^
 ||badoo.com^
 ||match.com^
 ||plentyoffish.com^
