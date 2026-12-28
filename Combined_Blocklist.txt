@@ -1,8 +1,8 @@
 # =====================================================================
-# # Derived from "Website Blocker by MrMattMCP" (last edit 28/12/2026)
-# Cleaned: 28/12/2026 - de-duplicated, malformed lines fixed,
-# redundant "www." entries removed (covered by base-domain rules).
-# Format: AdGuard Home / Adblock syntax (||domain^)
+# Created by: MrMattMCP (GitHub: MattWMCP)
+# Date: July 2026
+# Last Updated: December 2026 - 20:47pm
+# Update: Removed Duplicates, Categorised, Added Summary
 # =====================================================================
 
 # ---------------- SUMMARY ----------------
