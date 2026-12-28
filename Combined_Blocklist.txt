@@ -12,7 +12,8 @@
 # ADULT CONTENT / PORNOGRAPHY: 67385
 # EXTREME / GORE (SNUFF): 4
 # WILDCARD TLD BLOCKS: 1
-# TOTAL RULES: 68780
+# ACCEPTIONS: 1
+# TOTAL RULES: 68781
 # -----------------------------------------
 
 # =====================================================================
