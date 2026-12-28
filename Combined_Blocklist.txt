@@ -5,6 +5,16 @@
 # Format: AdGuard Home / Adblock syntax (||domain^)
 # =====================================================================
 
+# ******************************NOTES****************************
+# ||example.org^:block access to example.org and all its subdomains;
+# @@||example.org^:unblock access to example.org and all its subdomains;
+# 127.0.0.1 example.org:respond with 127.0.0.1 for example.org (but not for its subdomains);
+# ! Here goes a comment.:just a comment;
+# # Also a comment.:just a comment;
+# /REGEX/:block access to domains matching the specified regular expression.
+# *********************************************************************
+
+
 # ---------------- SUMMARY ----------------
 # SCAMS, FRAUD & HIGH-RISK SITES: 10
 # ADS & TRACKERS (YouTube / Google): 7
