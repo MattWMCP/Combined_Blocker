@@ -1,25 +1,25 @@
 # Title: Website Blocker by MrMattMCP - Tidied Edition
 # Microsoft Certified, ITILv3 Certified
 # Original creation: 05/07/2026 - 17:00pm
-# Updated: 28/12/2026
+# Tidied: 28/12/2026
 #
 # Format: AdGuard Home filtering rules (||domain^ syntax)
 # Changes: duplicates removed, redundant subdomain rules removed (already covered
 # by their parent domain), www. prefixes stripped to the bare domain, junk lines
 # removed, sections grouped and alphabetically sorted, headers normalised.
-# No new sites were added.
+# New sites were added on request - see the Added note in the summary.
 
 # =====================================================================
-#                           SUMMARY
+# SUMMARY
 # =====================================================================
 #
-# Total active rules: 54,922
-# Sections: 13 (ordered by rule count, largest first)
+# Total active rules: 55,008
+# Sections: 16 (ordered by rule count, largest first)
 #
 #   SECTION                                                RULES   SHARE
 #   --------------------------------------------------------------------
-#   ADULT - GENERAL                                       49,940   90.9%
-#   DATING & HOOKUP WEBSITES                               1,373    2.5%
+#   ADULT - GENERAL                                       49,940   90.8%
+#   DATING & HOOKUP WEBSITES                               1,378    2.5%
 #   ADULT - HENTAI & ANIME                                   908    1.7%
 #   ADULT - CAM & LIVE CHAT                                  715    1.3%
 #   ADULT - GAY & BI                                         654    1.2%
@@ -27,19 +27,23 @@
 #   ADULT - DATING & HOOKUP                                  339    0.6%
 #   EXTREME / GORE / SHOCK                                   285    0.5%
 #   ADULT - BDSM & FETISH                                    282    0.5%
+#   GAMBLING & BETTING                                        51    0.1%
+#   CRYPTO & TRADING                                          17    0.0%
+#   PIRACY & STREAMING                                        13    0.0%
 #   ADS & TRACKERS                                             5    0.0%
 #   REVIEW - MAINSTREAM SERVICES (still blocked)               5    0.0%
 #   SCAM / FRAUD / HIGH-RISK                                   4    0.0%
 #   TOP LEVEL DOMAIN (TLD) BLOCKING                            1    0.0%
 #   --------------------------------------------------------------------
-#   TOTAL                                                 54,922  100.0%
+#   TOTAL                                                 55,008  100.0%
 #
 # Tidied 28/12/2026: duplicates, redundant subdomain rules, www. prefixes,
 # junk and malformed lines removed. No sites were unblocked.
+# Added 28/12/2026: gambling, crypto and piracy sections, plus dating and adult gaps.
 # =====================================================================
 
 # =====================================================================
-#                       ADS & TRACKERS
+# ADS & TRACKERS
 # Advertising, ad delivery and tracking domains
 # =====================================================================
 
@@ -50,7 +54,7 @@
 ||googlesyndication.com^
 
 # =====================================================================
-#                 SCAM / FRAUD / HIGH-RISK
+# SCAM / FRAUD / HIGH-RISK
 # Suspected scam, fraud and high-risk destinations.
 # Some may affect legitimate services - review before relying on them.
 # =====================================================================
@@ -61,7 +65,7 @@
 ||lanky-bar.com^
 
 # =====================================================================
-#            REVIEW - MAINSTREAM SERVICES (still blocked)
+# REVIEW - MAINSTREAM SERVICES (still blocked)
 # Listed as scam/high-risk but are well-known legitimate sites.
 # Kept blocked to preserve original behaviour - delete any you actually use.
 # =====================================================================
@@ -73,14 +77,95 @@
 ||yahoo.com^
 
 # =====================================================================
-#                 TOP LEVEL DOMAIN (TLD) BLOCKING
+# TOP LEVEL DOMAIN (TLD) BLOCKING
 # Blocks every .xyz domain. Very broad - disable if it breaks sites.
 # =====================================================================
 
 ||xyz^
 
 # =====================================================================
-#                      DATING & HOOKUP WEBSITES
+# GAMBLING & BETTING
+# UK bookmakers, casinos and bingo sites.
+# Includes the National Lottery - delete that line if you buy tickets.
+# =====================================================================
+
+||10bet.com^
+||32red.com^
+||888casino.com^
+||888sport.com^
+||bet365.com^
+||betano.co.uk^
+||betdaq.com^
+||betfair.com^
+||betfred.com^
+||betmgm.com^
+||betvictor.com^
+||betway.com^
+||boylesports.com^
+||bwin.com^
+||casino.com^
+||casumo.com^
+||coral.co.uk^
+||draftkings.com^
+||fanduel.com^
+||foxybingo.com^
+||grosvenorcasinos.com^
+||jackpotjoy.com^
+||kwiff.com^
+||ladbrokes.com^
+||leovegas.com^
+||livescorebet.com^
+||matchbook.com^
+||meccabingo.com^
+||midnite.com^
+||monopolycasino.com^
+||mrgreen.com^
+||mrq.com^
+||national-lottery.co.uk^
+||netbet.co.uk^
+||paddypower.com^
+||partycasino.com^
+||pokerstars.com^
+||pokerstars.uk^
+||quinnbet.com^
+||royalpanda.com^
+||skybet.com^
+||skycasino.com^
+||smarkets.com^
+||spreadex.com^
+||talksportbet.com^
+||tombola.co.uk^
+||tote.co.uk^
+||unibet.com^
+||virginbet.com^
+||virgingames.com^
+||williamhill.com^
+
+# =====================================================================
+# CRYPTO & TRADING
+# Crypto exchanges, brokers and trading platforms.
+# =====================================================================
+
+||binance.com^
+||binance.us^
+||bitget.com^
+||bybit.com^
+||coinspot.com.au^
+||crypto.com^
+||deriv.com^
+||etoro.com^
+||gemini.com^
+||ig.com^
+||kraken.com^
+||kucoin.com^
+||mexc.com^
+||okx.com^
+||plus500.com^
+||robinhood.com^
+||xtb.com^
+
+# =====================================================================
+# DATING & HOOKUP WEBSITES
 # Mainstream dating and hookup services
 # =====================================================================
 
@@ -858,6 +943,7 @@
 ||lovez.jp^
 ||lovinga.com^
 ||lovoo.com^
+||lovoo.net^
 ||lulusloveshack.com^
 ||lusomeet.com^
 ||lusomeet.fr^
@@ -931,6 +1017,7 @@
 ||monsecretsexy.com^
 ||mtch.com^
 ||muslimdatingplanet.com^
+||muzmatch.com^
 ||muzz.com^
 ||my-casual-date.com^
 ||mydate.dk^
@@ -1202,6 +1289,7 @@
 ||seasonsdating.co.uk^
 ||sechoisir.com^
 ||seekeo.com^
+||seeking.com^
 ||seekingcougars.com^
 ||seeklovenet.s3.amazonaws.com^
 ||sekscamera.nl^
@@ -1228,6 +1316,7 @@
 ||seniorfetish.com^
 ||seniorfriendfinder.com^
 ||seniorlesbians.com^
+||seniormatch.com^
 ||seniorpeoplemeet.biz^
 ||seniorpolyamory.com^
 ||seniorsbi.com^
@@ -1248,6 +1337,7 @@
 ||sielsmaats.com^
 ||silverdating.com^
 ||silvergaysingles.com^
+||silversingles.com^
 ||silversurfersdating.com^
 ||singaporelovelinks.com^
 ||single-russian-woman.com^
@@ -4175,7 +4265,7 @@
 ||zlesbian.com^
 
 # =====================================================================
-#                    ADULT - BDSM & FETISH
+# ADULT - BDSM & FETISH
 # BDSM, fetish and bondage content
 # Keyword-based grouping - approximate.
 # =====================================================================
@@ -44015,7 +44105,6 @@
 ||suj.porn^
 ||suj.ru^
 ||sukaporn.com^
-||sukebei.nyaa.si^
 ||sukebei.pantsu.cat^
 ||sukebei.tordl.com^
 ||sukebepeople.blogspot.com^
@@ -45854,6 +45943,7 @@
 ||thothub.org^
 ||thothub.su^
 ||thothub.to^
+||thothub.tv^
 ||thothub.vip^
 ||thotleaks.org^
 ||thotmax.com^
@@ -54755,6 +54845,25 @@
 ||zzztube.com^
 ||zzztube.ru^
 ||zzztube.tv^
+
+# =====================================================================
+# PIRACY & STREAMING
+# Torrent, streaming and illegal sports stream sites.
+# =====================================================================
+
+||1337x.to^
+||buffstreams.tv^
+||dodi-repacks.site^
+||fitgirl-repacks.site^
+||fmovies.to^
+||nyaa.si^
+||putlocker.com^
+||soap2day.to^
+||streameast.to^
+||thepiratebay.org^
+||torrentgalaxy.to^
+||totalsportek.com^
+||yts.mx^
 
 # =====================================================================
 # EXTREME / GORE / SHOCK
