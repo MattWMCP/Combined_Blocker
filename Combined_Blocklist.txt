@@ -61,7 +61,6 @@
 # =====================================================================
 
 ||exchange.pointpay.io^
-||flixbaba.net^
 ||gltechnologies.net^
 ||lanky-bar.com^
 
